@@ -1,5 +1,6 @@
 title: MSYS2 配置
 date: 2016-03-24 10:25:10
+updated: 2017-08-08 12:28:46 +0800
 categories: Notes
 tags:
 - msys2

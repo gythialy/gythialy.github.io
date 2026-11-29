@@ -1,6 +1,7 @@
 ---
 title: 在 Ubuntu 中自动挂载 SMB 共享
 date: 2021-04-15 10:19:36
+updated: 2022-07-05 16:06:42 +0800
 tags:
 - Linux
 - Ubuntu

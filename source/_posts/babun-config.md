@@ -1,6 +1,7 @@
 ---
 title: babun 配置
 date: 2016-05-04 09:09:36
+updated: 2023-02-07 11:02:38 +0800
 categories: Notes
 tags:
 - babun

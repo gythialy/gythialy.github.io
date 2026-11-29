@@ -1,6 +1,7 @@
 ---
 title: 基于 Treafik v2 部署 Bitwarden RS
 date: 2020-03-26 11:13:30
+updated: 2024-05-07 12:06:03 +0800
 categories: Notes
 tags:
   - Docker-Compose

@@ -3,6 +3,7 @@ layout: publish
 title: 自动更新 GitHub Profile
 categories: Notes
 date: 2020-08-13 13:43:12
+updated: 2020-08-13 14:04:33 +0800
 tags:
 - GitHub Actions
 - GitHub

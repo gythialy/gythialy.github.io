@@ -6,6 +6,7 @@ tags:
   - antigen
 categories: Notes
 date: 2023-02-18 17:44:47
+updated: 2025-05-27 10:12:05 +0900
 ---
 
 之前介绍了使用 {% post_link zsh-config antigen %} 和 {% post_link zsh-sheldon-config sheldon %} 管理 Zsh 配置，由于 antigen 已经停止维护了，后面就有了 [antibody](https://getantibody/antibody)，但是这个也停止维护了，最终就有了继任者 [antidote](https://github.com/mattmc3/antidote)，这几个使用上都大同小异。

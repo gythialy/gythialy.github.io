@@ -1,6 +1,7 @@
 ---
 title: 把 Open Artifact 接进 Alma：从 skill 到会话桥接
 date: 2026-11-29 18:18:35
+updated: 2026-11-29 18:37:53 +0800
 tags:
   - Alma
   - Open Artifact

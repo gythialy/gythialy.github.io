@@ -1,6 +1,7 @@
 ---
 title: 自动部署 Hexo 到 Github Pages
 date: 2024-05-08 10:07:03
+updated: 2024-05-08 11:56:31 +0800
 tags:
 - Tips
 - Hexo

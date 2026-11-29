@@ -1,5 +1,6 @@
 title: Jetty 配置 Log4J
 date: 2016-03-28 13:15:48
+updated: 2017-08-08 12:28:46 +0800
 categories: Notes
 tags:
 - Jetty

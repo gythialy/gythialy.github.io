@@ -1,5 +1,6 @@
 title: 手动下载 XCode 文档和模拟器
 date: 2016-03-26 23:04:45
+updated: 2021-04-15 10:34:56 +0800
 categories: Notes
 tags:
 - macOS

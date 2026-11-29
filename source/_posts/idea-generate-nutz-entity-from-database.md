@@ -1,6 +1,7 @@
 ---
 title: IDEA 通过数据库生成 Nutz 实体类
 date: 2018-02-07 15:41:49
+updated: 2024-05-07 12:06:03 +0800
 categories: Programming 
 tags:
 - Groovy

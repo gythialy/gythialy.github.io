@@ -1,6 +1,7 @@
 ---
 title: GPG 导入导出 Key
 date: 2017-03-22 15:26:05
+updated: 2019-12-26 14:16:14 +0800
 categories: Notes
 tags: 
 - gpg

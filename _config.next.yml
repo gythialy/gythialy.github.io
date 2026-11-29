@@ -25,7 +25,6 @@ custom_file_path:
   #mixin: source/_data/mixins.styl
   # style: source/_data/styles.styl
 
-
 # ---------------------------------------------------------------
 # Scheme Settings
 # ---------------------------------------------------------------
@@ -39,6 +38,11 @@ scheme: Gemini
 # Dark Mode
 darkmode: true
 
+favicon:
+  small: /images/favicon-16x16.png
+  medium: /images/favicon-32x32.png
+  apple_touch_icon: /images/apple-touch-icon.png
+  safari_pinned_tab:
 
 # ---------------------------------------------------------------
 # Menu Settings
@@ -199,7 +203,7 @@ font:
   # Global font settings used for all elements inside <body>.
   global:
     external: true
-    family: 
+    family:
     size:
 
   # Font settings for site title (.site-title).
@@ -223,7 +227,6 @@ font:
   codes:
     external: true
     family: PT Mono
-
 
 # ---------------------------------------------------------------
 # SEO Settings
@@ -272,7 +275,6 @@ math:
     # See: https://github.com/KaTeX/KaTeX/tree/master/contrib/copy-tex
     copy_tex: false
 
-
 # ---------------------------------------------------------------
 # External Libraries
 # See: https://theme-next.js.org/docs/third-party-services/external-libraries
@@ -317,7 +319,6 @@ quicklink:
   timeout: 3000
   # Default (true) will attempt to use the fetch() API if supported (rather than link[rel=prefetch]).
   priority: true
-
 
 # ---------------------------------------------------------------
 # Animation Settings
@@ -399,9 +400,9 @@ giscus:
   category_id: DIC_kwDOAoRL-84CSxue # Github discussion category id
   # Available values: pathname | url | title | og:title
   mapping: pathname
-  # Available values: 0 | 1 
+  # Available values: 0 | 1
   reactions_enabled: 1
-   # Available values: 0 | 1 
+    # Available values: 0 | 1
   emit_metadata: 1
   # Available values: light | dark | dark_high_contrast | transparent_dark | preferred-color-scheme
   theme: preferred-color-scheme

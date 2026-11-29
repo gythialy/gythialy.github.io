@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">机械境 favicon</title>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#F5F1E8"/>
+  <path d="m18 20 11 12-11 12" fill="none" stroke="#17191C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 40h12" fill="none" stroke="#E65F45" stroke-width="6" stroke-linecap="round"/>
+</svg>

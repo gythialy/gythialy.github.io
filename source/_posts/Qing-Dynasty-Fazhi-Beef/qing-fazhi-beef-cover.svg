@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Qing dynasty beef recipe comic illustration">
+  <defs>
+    <pattern id="halftone" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="2.6" fill="#b98c67" opacity="0.35"/>
+    </pattern>
+    <pattern id="wood" width="160" height="44" patternUnits="userSpaceOnUse">
+      <rect width="160" height="44" fill="#c98a55"/>
+      <path d="M0 12 Q40 4 80 12 T160 10 M0 30 Q50 38 100 29 T160 32" fill="none" stroke="#8a5a39" stroke-width="3" opacity="0.5"/>
+    </pattern>
+    <pattern id="cloth" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 12 H24 M12 0 V24" stroke="#6f8f86" stroke-width="1.5" opacity="0.25"/>
+    </pattern>
+    <clipPath id="potClip">
+      <path d="M885 545 Q900 520 935 518 H1225 Q1260 520 1275 545 L1250 745 Q1240 780 1200 782 H960 Q920 780 910 745 Z"/>
+    </clipPath>
+    <style>
+      .ink{fill:none;stroke:#302a25;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#302a25;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .soft{fill:none;stroke:#6b4f3a;stroke-width:3;stroke-linecap:round;opacity:.55}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f6e8cf"/>
+  <rect width="1600" height="900" fill="url(#halftone)" opacity="0.5"/>
+
+  <rect x="42" y="42" width="1516" height="816" rx="26" fill="#fff7e8" stroke="#302a25" stroke-width="10"/>
+  <rect x="64" y="64" width="1472" height="772" rx="16" fill="none" stroke="#b98c67" stroke-width="3" stroke-dasharray="18 12"/>
+
+  <!-- empty comic bubble: safe area for titles in any theme -->
+  <path d="M132 135 Q132 108 160 108 H520 Q550 108 550 138 V286 Q550 316 520 316 H330 L278 372 L286 316 H160 Q132 316 132 286 Z" fill="#fffdf6" stroke="#302a25" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M172 170 H500 M172 205 H455 M172 240 H410" class="soft"/>
+
+  <!-- upper-right shelf and utensils -->
+  <path d="M1140 150 H1480 V174 H1140 Z" fill="#8a5a39" stroke="#302a25" stroke-width="6"/>
+  <path d="M1175 174 V250 M1285 174 V238 M1395 174 V264" class="thin"/>
+  <circle cx="1175" cy="272" r="24" fill="#e4c27e" stroke="#302a25" stroke-width="6"/>
+  <path d="M1270 238 Q1300 270 1285 310 Q1270 340 1285 356" class="ink"/>
+  <path d="M1380 264 L1370 350 M1402 264 L1412 350 M1370 350 Q1391 366 1412 350" class="thin"/>
+
+  <!-- window with evening hills -->
+  <rect x="700" y="110" width="360" height="230" rx="10" fill="#d9e2d2" stroke="#302a25" stroke-width="7"/>
+  <circle cx="970" cy="166" r="34" fill="#f2cf8c" stroke="#302a25" stroke-width="5"/>
+  <path d="M700 300 Q790 230 880 300 Q960 245 1060 300 V340 H700 Z" fill="#7e9b86" stroke="#302a25" stroke-width="5"/>
+  <path d="M880 110 V340 M700 225 H1060" class="thin"/>
+
+  <!-- back wall spice jars -->
+  <rect x="590" y="380" width="120" height="140" rx="12" fill="#e9d2a8" stroke="#302a25" stroke-width="6"/>
+  <rect x="610" y="356" width="80" height="28" rx="8" fill="#b76f4a" stroke="#302a25" stroke-width="5"/>
+  <path d="M620 430 Q650 410 680 430 M620 460 Q650 440 680 460" class="soft"/>
+  <rect x="1320" y="410" width="110" height="112" rx="10" fill="#d8b98e" stroke="#302a25" stroke-width="6"/>
+  <path d="M1345 445 H1405 M1345 475 H1390" class="soft"/>
+
+  <!-- table -->
+  <path d="M100 610 H1500 L1540 818 H60 Z" fill="url(#wood)" stroke="#302a25" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M100 610 H1500" class="ink"/>
+
+  <!-- open cookbook -->
+  <path d="M420 640 Q520 610 620 648 Q700 675 780 642 V790 Q690 824 620 796 Q520 766 420 798 Z" fill="#fbf3df" stroke="#302a25" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M620 648 V796" class="thin"/>
+  <path d="M455 675 Q520 660 585 682 M455 710 Q520 695 585 717 M455 745 Q520 730 580 750" class="soft"/>
+  <path d="M655 682 Q715 662 750 676 M655 717 Q715 697 755 711 M655 752 Q715 732 750 746" class="soft"/>
+  <path d="M438 628 Q520 596 605 632 M642 632 Q720 600 770 626" class="thin"/>
+
+  <!-- clay pot body -->
+  <path d="M885 545 Q900 520 935 518 H1225 Q1260 520 1275 545 L1250 745 Q1240 780 1200 782 H960 Q920 780 910 745 Z" fill="#b85f45" stroke="#302a25" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#potClip)">
+    <rect x="880" y="650" width="410" height="150" fill="url(#halftone)" opacity="0.55"/>
+    <path d="M900 690 H1270" stroke="#7d3f31" stroke-width="6" opacity="0.6"/>
+  </g>
+  <ellipse cx="1080" cy="545" rx="195" ry="52" fill="#e7c58d" stroke="#302a25" stroke-width="8"/>
+  <ellipse cx="1080" cy="545" rx="158" ry="34" fill="#8c4a36" stroke="#302a25" stroke-width="5"/>
+  <path d="M925 535 Q1005 508 1080 535 Q1155 562 1235 535" class="thin"/>
+  <path d="M885 585 Q845 600 858 645 Q870 680 910 675" class="ink"/>
+  <path d="M1275 585 Q1315 600 1302 645 Q1290 680 1250 675" class="ink"/>
+
+  <!-- beef chunks and spices in pot -->
+  <path d="M1000 532 Q1015 510 1045 520 Q1070 532 1055 558 Q1030 575 1005 560 Z" fill="#7a3f31" stroke="#302a25" stroke-width="4"/>
+  <path d="M1090 520 Q1125 505 1145 530 Q1150 555 1120 562 Q1090 558 1085 538 Z" fill="#7a3f31" stroke="#302a25" stroke-width="4"/>
+  <path d="M1160 540 Q1185 525 1205 545 Q1212 565 1185 572 Q1160 568 1155 552 Z" fill="#7a3f31" stroke="#302a25" stroke-width="4"/>
+  <g fill="#5f3b2a" stroke="#302a25" stroke-width="3">
+    <path d="M1055 540 l14 -8 4 16 16 4 -12 12 2 16 -16 -8 -14 8 2 -16 -12 -12 16 -4 Z"/>
+    <path d="M1140 500 l12 -6 4 14 14 4 -10 10 2 14 -14 -6 -12 8 0 -14 -10 -10 14 -4 Z"/>
+  </g>
+
+  <!-- steam turning into comic bubbles -->
+  <path d="M985 490 Q940 450 980 410 Q1020 370 980 330" class="ink"/>
+  <path d="M1080 490 Q1040 440 1085 400 Q1130 360 1090 315" class="ink"/>
+  <path d="M1175 490 Q1220 450 1185 410 Q1145 370 1185 330" class="ink"/>
+  <path d="M930 320 Q930 290 960 290 H1035 Q1065 290 1065 320 V370 Q1065 400 1035 400 H990 L960 430 L968 400 H960 Q930 400 930 370 Z" fill="#fffdf6" stroke="#302a25" stroke-width="6"/>
+  <path d="M1130 280 Q1130 254 1156 254 H1240 Q1266 254 1266 280 V330 Q1266 356 1240 356 H1200 L1170 386 L1178 356 H1156 Q1130 356 1130 330 Z" fill="#fffdf6" stroke="#302a25" stroke-width="6"/>
+  <path d="M955 330 H1035 M1155 295 H1240" class="soft"/>
+
+  <!-- foreground ingredients -->
+  <path d="M180 710 Q205 675 235 710 Q255 735 225 760 Q190 775 170 740 Z" fill="#d9a66a" stroke="#302a25" stroke-width="5"/>
+  <path d="M225 760 Q260 730 300 750 M240 740 Q280 715 320 730" class="thin"/>
+  <path d="M1420 690 h100 v96 h-100 z" fill="#e9d2a8" stroke="#302a25" stroke-width="6"/>
+  <path d="M1445 690 v-34 h50 v34" class="ink"/>
+  <path d="M1440 735 H1500" class="soft"/>
+  <path d="M1320 760 Q1350 725 1390 760 Q1410 785 1375 805 Q1335 815 1315 785 Z" fill="#8fa98d" stroke="#302a25" stroke-width="5"/>
+  <path d="M1335 790 Q1370 770 1400 785" class="soft"/>
+
+  <!-- comic panel corner accents -->
+  <path d="M80 130 H130 M80 130 V180 M1520 130 H1470 M1520 130 V180 M80 770 H130 M80 770 V720 M1520 770 H1470 M1520 770 V720" class="ink"/>
+</svg>

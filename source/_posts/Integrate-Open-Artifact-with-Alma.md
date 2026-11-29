@@ -1,18 +1,20 @@
 ---
 title: 把 Open Artifact 接进 Alma：从 skill 到会话桥接
-date: 2026-11-29 18:18:35
-updated: 2026-11-29 18:37:53 +0800
 tags:
   - Alma
   - Open Artifact
   - Tools
   - Workflow
 categories: Notes
+date: 2026-11-29 18:18:35
+updated: 2026-11-29 19:09:00 +0800
 ---
 
 Open Artifact 负责承载设计画布、文档、白板和演示稿；Alma 负责对话和任务执行。把两者接起来之后，最直接的收益是：在 Artifact 页面上留下的评论和“Send to agent”能回到**当前那个 Alma 会话**，而不是变成一条无人认领的消息。
 
 难点也在这里：Open Artifact 的 skill 会随包管理器更新，Alma 的会话又是按 thread 隔离的。直接改上游 skill 会被覆盖；只用一套全局 session 又会把不同线程的评论串到一起。所以这里采用“上游 skill + 个人 wrapper + 每会话桥接进程”的结构。
+
+<!-- more -->
 
 ## 整体思路
 

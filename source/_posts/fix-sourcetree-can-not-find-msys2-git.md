@@ -1,5 +1,6 @@
 title: 修正 SourceTree 无法识别 msys2 中 Git
 date: 2016-03-23 09:33:32
+updated: 2017-08-08 12:28:46 +0800
 categories: Notes
 tags:
 - SourceTree

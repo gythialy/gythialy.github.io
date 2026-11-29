@@ -28,6 +28,9 @@ i18n_dir: :lang
 skip_render:
 
 # Writing
+# Fall back to the post date when front matter has no explicit updated value,
+# so CI checkout mtime never leaks into dateModified
+updated_option: date
 new_post_name: :title.md # File name of new posts
 default_layout: post
 titlecase: false # Transform title into titlecase

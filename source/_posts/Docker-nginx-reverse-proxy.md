@@ -1,6 +1,7 @@
 ---
 title: Docker nginx 反向代理设置
 date: 2018-01-25 12:59:53
+updated: 2024-05-07 12:06:03 +0800
 categories: Notes
 tags:
 - Docker

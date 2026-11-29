@@ -5,6 +5,7 @@ tags:
   - gpg
 categories: Notes
 date: 2023-02-17 11:13:20
+updated: 2023-02-17 11:27:53 +0800
 ---
 
 - 安装 `gpg` 和 `pinentry`

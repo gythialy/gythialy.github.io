@@ -5,6 +5,7 @@ tags:
   - Ubuntu
 categories: Notes
 date: 2017-08-10 15:17:29
+updated: 2024-05-07 12:06:03 +0800
 ---
 
 ### 在线安装

@@ -1,6 +1,7 @@
 ---
 title: Docker Java 应用镜像
 date: 2018-02-01 16:36:34
+updated: 2024-05-07 12:06:03 +0800
 categories: Notes
 tags:
 - Docker

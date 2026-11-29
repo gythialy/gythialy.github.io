@@ -1,6 +1,7 @@
 ---
 title: 通过 GitHub Actions 自动部署 Hexo
 date: 2019-08-23 20:14:27
+updated: 2020-05-22 10:55:25 +0800
 tags:
   - Hexo
   - GitHub Pages

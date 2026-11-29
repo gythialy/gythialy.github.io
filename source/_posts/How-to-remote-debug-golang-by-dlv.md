@@ -1,6 +1,7 @@
 ---
 title: 远程调试 golang 应用
 date: 2021-04-20 14:33:26
+updated: 2024-05-07 12:06:03 +0800
 categories: Notes
 tags:
   - Delve

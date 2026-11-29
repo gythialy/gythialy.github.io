@@ -8,6 +8,7 @@ tags:
   - Tips
 categories: Notes
 date: 2023-02-15 13:51:21
+updated: 2023-02-15 13:52:39 +0800
 ---
 
 通过 `WATCHTOWER_NOTIFICATION_URL` 定义 Telegram 的[通知信息](https://containrrr.dev/shoutrrr/v0.6/services/telegram/)，当然了也可以定义其他的通知方式。底层是通过 [shoutrrr](https://containrrr.dev/shoutrrr/v0.6/services/overview/) 实现的，只要 shoutrrr 支持的方式这里都可以用。

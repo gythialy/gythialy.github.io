@@ -5,6 +5,7 @@ tags:
   - Zsh
 categories: Notes
 date: 2024-05-05 16:47:13
+updated: 2024-05-07 12:06:03 +0800
 ---
 
 

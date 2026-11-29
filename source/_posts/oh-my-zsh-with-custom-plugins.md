@@ -5,6 +5,7 @@ tags:
   - oh-my-zsh
 categories: Notes
 date: 2024-05-07 10:45:27
+updated: 2024-09-24 19:04:24 +0800
 ---
 
 在折腾过{% post_link zsh-config antigen %}、{% post_link zsh-antidote-config antidote %}、{% post_link zsh-sheldon-config sheldon %}等 Zsh 的包管理器之后，我发现我主要使用的还是 [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh)。那就回归本源，再加上现在 oh-my-zsh 也可以自定义 Plugin。

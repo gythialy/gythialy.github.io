@@ -59,7 +59,7 @@ menu:
   # categories: /categories/ || fa fa-th
   archives: /archives/ || fa fa-archive
   #schedule: /schedule/ || fa fa-calendar
-  # sitemap: /sitemap.xml || fa fa-sitemapfa fa-sitemap
+  # sitemap: /sitemap.xml || fa fa-sitemap
   #commonweal: /404/ || fa fa-heartbeat
 
 # Sidebar Avatar
@@ -144,8 +144,6 @@ theme_color:
 body_scrollbar:
   # Place the scrollbar over the content.
   overlay: false
-  # Present the scrollbar even if the content is not overflowing.
-  stable: false
 
 codeblock:
   # Code Highlight theme
@@ -153,9 +151,6 @@ codeblock:
   theme:
     light: default
     dark: stackoverflow-dark
-  prism:
-    light: prism
-    dark: prism-dark
   # Add copy button on codeblock
   copy_button:
     enable: true
@@ -212,17 +207,6 @@ font:
     family:
     size:
 
-  # Font settings for headlines (<h1> to <h6>).
-  headings:
-    external: false
-    family: Amita
-    size:
-
-  # Font settings for posts (.post-body).
-  posts:
-    external: false
-    family: Montserrat
-
   # Font settings for <code> and code blocks.
   codes:
     external: true
@@ -238,9 +222,8 @@ font:
 index_with_subtitle: false
 
 # Automatically add external URL with Base64 encrypt & decrypt.
-exturl: true
-# If true, an icon will be attached to each external URL
-exturl_icon: true
+# Kept off: the encoded form breaks external links in feeds and hides real hrefs from crawlers.
+exturl: false
 
 # Google Webmaster tools verification.
 # See: https://developers.google.com/search
@@ -296,7 +279,7 @@ mediumzoom: true
 # Automatically insert whitespace between CJK and half-width characters.
 # For more information: https://github.com/vinta/pangu.js
 # Server-side plugin: https://github.com/next-theme/hexo-pangu
-pangu: true
+pangu: false
 
 # Prefetch links based on what is in the user's viewport.
 # For more information: https://getquick.link
@@ -363,7 +346,7 @@ canvas_ribbon:
 # Google Analytics
 # See: https://analytics.google.com
 google_analytics:
-  tracking_id: UA-75661536-1
+  tracking_id: G-Q98XTK4QN2
   # By default, NexT will load an external gtag.js script on your site.
   # If you only need the pageview feature, set the following option to true to get a better performance.
   only_pageview: false
@@ -377,15 +360,12 @@ google_analytics:
 # Dependencies: https://github.com/next-theme/hexo-generator-searchdb
 local_search:
   enable: true
-  # If auto, trigger search by changing input.
-  # If manual, trigger search by pressing enter key or search button.
-  trigger: auto
   # Show top n results per article, show all results by setting to -1
   top_n_per_article: 10
   # Unescape html strings to the readable one.
   unescape: true
   # Preload the search data when the page loads.
-  preload: true
+  preload: false
 
 # https://github.com/next-theme/hexo-next-giscus
 giscus:
@@ -400,30 +380,13 @@ giscus:
   reactions_enabled: 1
     # Available values: 0 | 1
   emit_metadata: 1
-  # Available values: light | dark | dark_high_contrast | transparent_dark | preferred-color-scheme
-  theme: preferred-color-scheme
-  # Available values: en | zh-C
-  lang: en
-  # Available value: anonymous
-  crossorigin: anonymous
+  # Available values: light | dark | dark_high_contrast | transparent_dark | preferred_color_scheme
+  theme: preferred_color_scheme
+  # Available values: en | zh-CN
+  lang: zh-CN
   # Place the comment box above the comments
   input_position: bottom
   # Load the comments lazily
   loading: lazy
 
-# JavaScript 3D library.
-# Dependencies: https://github.com/next-theme/hexo-next-three
-three:
-  enable: true
-  # CDN must use ESM version.
-  # e.g. https://cdn.jsdelivr.net/npm/three@latest/build/three.module.min.js
-  cdn:
-  waves:
-    enable: false
-    cdn:
-  lines:
-    enable: true
-    cdn:
-  sphere:
-    enable: false
-    cdn:
+# three.js 装饰动画关闭后，hexo-next-three 的 waves/lines/sphere 全部走插件默认（均 false）。

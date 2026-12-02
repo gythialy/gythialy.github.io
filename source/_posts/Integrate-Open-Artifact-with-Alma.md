@@ -20,17 +20,17 @@ updated: 2026-11-29 23:25:00 +0800
 
 ## 配套代码
 
-实现已经开源在 [Alma Open Artifact skills](https://github.com/gythialy/alma-open-artifact-skills)。本文只讲设计思路和可复制的提示词，具体字段、脚本和页面实现以 repo 为准。
+实现已经开源在 [Alma Open Artifact skills](https://github.com/gythialy/alma-open-artifact-skills/tree/v0.1.0)。本文只讲设计思路和可复制的提示词，具体字段、脚本和页面实现以 repo 为准。
 
 | 本文讲的思路                 | 代码位置                                                                                                                            |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| wrapper 的调用顺序与会话注入 | [wrapper skill](https://github.com/gythialy/alma-open-artifact-skills/blob/main/skills/open-artifact/SKILL.md)                      |
-| 按 thread 幂等 attach        | [ensure-attach.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/main/skills/open-artifact/scripts/ensure-attach.mjs) |
-| 评论回传与 thread 生命周期   | [bridge.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/main/skills/open-artifact/scripts/bridge.mjs)               |
-| 验收台账的页面和字段         | [verify 类型](https://github.com/gythialy/alma-open-artifact-skills/tree/main/artifact-types/verify)                                |
-| 一份合成台账                 | [content.json 样例](https://github.com/gythialy/alma-open-artifact-skills/blob/main/examples/verify/content.json)                   |
-| 安装、验证、卸载             | [安装文档](https://github.com/gythialy/alma-open-artifact-skills/blob/main/docs/install.md)                                         |
-| 消息流与生命周期             | [架构文档](https://github.com/gythialy/alma-open-artifact-skills/blob/main/docs/architecture.md)                                    |
+| wrapper 的调用顺序与会话注入 | [wrapper skill](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/skills/open-artifact/SKILL.md)                      |
+| 按 thread 幂等 attach        | [ensure-attach.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/skills/open-artifact/scripts/ensure-attach.mjs) |
+| 评论回传与 thread 生命周期   | [bridge.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/skills/open-artifact/scripts/bridge.mjs)               |
+| 验收台账的页面和字段         | [verify 类型](https://github.com/gythialy/alma-open-artifact-skills/tree/v0.1.0/artifact-types/verify)                                |
+| 一份合成台账                 | [content.json 样例](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/examples/verify/content.json)                   |
+| 安装、验证、卸载             | [安装文档](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/docs/install.md)                                         |
+| 消息流与生命周期             | [架构文档](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/docs/architecture.md)                                    |
 
 ## 整体思路
 
@@ -66,13 +66,13 @@ alma skill install JimLiu/open-artifact
 
 在 `~/.config/alma/skills/open-artifact/SKILL.md` 放一个同名 personal skill，Alma 会优先读它。它只做三件事：先跑 `ensure-attach.mjs` 确保当前 thread 已注册；再读上游 `SKILL.md`，让 artifact 类型、check、snapshot、comments 的规则始终跟官方一致；最后给每次 CLI 调用注入 `OPEN_ARTIFACT_HARNESS=alma` 和 `OPEN_ARTIFACT_SESSION="$ALMA_THREAD_ID"`。
 
-顺序不能反。attach 失败就停下，不退化成“没注册 session 的裸调用”。另外，zsh 下不要用变量保存整条命令再展开，那不会按空格分词；用函数包装 `oa()` 才稳。完整的 frontmatter 和包装函数见 [wrapper skill](https://github.com/gythialy/alma-open-artifact-skills/blob/main/skills/open-artifact/SKILL.md)。
+顺序不能反。attach 失败就停下，不退化成“没注册 session 的裸调用”。另外，zsh 下不要用变量保存整条命令再展开，那不会按空格分词；用函数包装 `oa()` 才稳。完整的 frontmatter 和包装函数见 [wrapper skill](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/skills/open-artifact/SKILL.md)。
 
 ## 写 ensure-attach：按 thread 幂等 attach
 
 `ensure-attach.mjs` 的职责很小：确定 session、确认 daemon 在跑、检查当前 thread 是否已有可用 bridge，没有才启动。
 
-它用 `~/.config/alma/open-artifact/run/<thread-id>.pid` 和 `.ready` 两个文件判断“已经连上”：进程活着且 ready 文件存在，就直接退出。否则先补一次 daemon 配置，再以 detached + unref 方式启动 bridge 并等待 ready 出现。这样同一 thread 重复触发不会起多份进程，不同 thread 又各自独立。实现见 [ensure-attach.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/main/skills/open-artifact/scripts/ensure-attach.mjs)。
+它用 `~/.config/alma/open-artifact/run/<thread-id>.pid` 和 `.ready` 两个文件判断“已经连上”：进程活着且 ready 文件存在，就直接退出。否则先补一次 daemon 配置，再以 detached + unref 方式启动 bridge 并等待 ready 出现。这样同一 thread 重复触发不会起多份进程，不同 thread 又各自独立。实现见 [ensure-attach.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/skills/open-artifact/scripts/ensure-attach.mjs)。
 
 ## 写 bridge：把页面事件送回当前会话
 
@@ -85,7 +85,7 @@ alma skill install JimLiu/open-artifact
 
 Handshake 带 `agentName: "Alma"`、`tools: "cli"` 和 `wake.resume`，让 daemon 知道它是一个可恢复的会话型 harness。投递消息时按 `artifactId + at + text` 去重，避免重连后同一条评论重复唤醒会话。
 
-心跳里同时检查 thread 是否还存在。thread 被删就 detach 并清理自己的注册；Alma 连续不可用时也主动退出。这个细节能避免留下僵尸 session。运行文件放在 `~/.config/alma/open-artifact/run/`，只有 `.pid`、`.ready` 和日志，全部是本地状态。完整逻辑见 [bridge.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/main/skills/open-artifact/scripts/bridge.mjs)，时序见 [架构文档](https://github.com/gythialy/alma-open-artifact-skills/blob/main/docs/architecture.md)。
+心跳里同时检查 thread 是否还存在。thread 被删就 detach 并清理自己的注册；Alma 连续不可用时也主动退出。这个细节能避免留下僵尸 session。运行文件放在 `~/.config/alma/open-artifact/run/`，只有 `.pid`、`.ready` 和日志，全部是本地状态。完整逻辑见 [bridge.mjs](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/skills/open-artifact/scripts/bridge.mjs)，时序见 [架构文档](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/docs/architecture.md)。
 
 ## verify 类型：把验收判定也送回会话
 
@@ -100,13 +100,13 @@ Handshake 带 `agentName: "Alma"`、`tools: "cli"` 和 `wake.resume`，让 daemo
 | `claims[].verdict` | 审阅者 | Pass / Reject / Waive，agent 永不代写                       |
 | `notVerified[]`    | agent  | 没条件查的项写明具体原因                                    |
 
-亮暗两套主题各自映射、各自留证据，不从亮色反推暗色。claim id 跨修订保持稳定，否则锚点评论会指错要求。`verify` 类型只有 `info` 和 `snapshot` 两个 artifact action；类型本身用 `oa types check verify` 检查，不要调用不存在的 `check` action。完整手册见 [类型 SKILL.md](https://github.com/gythialy/alma-open-artifact-skills/blob/main/artifact-types/verify/SKILL.md)，数据结构见 [合成样例](https://github.com/gythialy/alma-open-artifact-skills/blob/main/examples/verify/content.json)。
+亮暗两套主题各自映射、各自留证据，不从亮色反推暗色。claim id 跨修订保持稳定，否则锚点评论会指错要求。`verify` 类型只有 `info` 和 `snapshot` 两个 artifact action；类型本身用 `oa types check verify` 检查，不要调用不存在的 `check` action。完整手册见 [类型 SKILL.md](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/artifact-types/verify/SKILL.md)，数据结构见 [合成样例](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/examples/verify/content.json)。
 
 审阅者点“把判定发给 agent”后，走的还是前面那条链路：`comments.sendToAgent` → `wake.deliver` → `session.attach` 绑定的 thread。agent 侧只读评论、只修被驳回的 claim，更新证据和 `result`，保留 `verdict`、`verdictAt`、`reviewer`，最后回复并 resolve。判定权始终在人手里。
 
 ## 验证桥接
 
-按 [安装文档](https://github.com/gythialy/alma-open-artifact-skills/blob/main/docs/install.md) 单独跑一次 attach，正常输出是 `attached to <session>` 或 `already attached`，运行目录里会出现当前 thread 的 `.pid` 和 `.ready`。再用一次只读 CLI 调用确认 session 上下文生效，最后在 Artifact 页面留一条评论，看它是否进入**对应 thread**。
+按 [安装文档](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/docs/install.md) 单独跑一次 attach，正常输出是 `attached to <session>` 或 `already attached`，运行目录里会出现当前 thread 的 `.pid` 和 `.ready`。再用一次只读 CLI 调用确认 session 上下文生效，最后在 Artifact 页面留一条评论，看它是否进入**对应 thread**。
 
 如果两个 thread 都能收到同一条评论，说明 session 没传对：先检查 CLI 的 `OPEN_ARTIFACT_SESSION`，再检查 bridge 的 ready 文件是不是旧进程遗留。
 
@@ -214,7 +214,7 @@ Handshake 带 `agentName: "Alma"`、`tools: "cli"` 和 `wake.resume`，让 daemo
 
 ### 建立验收台账
 
-用前面那个 `verify` 类型，把批准稿和真机截图并排，每条结论带命令和原始输出。字段见“verify 类型”一节和 [合成样例](https://github.com/gythialy/alma-open-artifact-skills/blob/main/examples/verify/content.json)，这里只写提示词：
+用前面那个 `verify` 类型，把批准稿和真机截图并排，每条结论带命令和原始输出。字段见“verify 类型”一节和 [合成样例](https://github.com/gythialy/alma-open-artifact-skills/blob/v0.1.0/examples/verify/content.json)，这里只写提示词：
 
 ```text
 按 verify 类型建一个验收台账：

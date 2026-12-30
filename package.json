@@ -27,7 +27,7 @@
     "hexo-theme-next": "^8.29.1"
   },
   "devDependencies": {
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.95.0"
   },
   "engines": {
